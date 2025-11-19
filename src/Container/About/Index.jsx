@@ -7,12 +7,12 @@ import "./styles.scss";
 const personalDetails = [
   {
     label: "Name:",
-    value: "Malvin Famous",
+    value: "Malvin Famous Sunday",
   },
 
   {
     label: "Address:",
-    value: "Nigeria",
+    value: " Port-Harcourt Nigeria",
   },
 
   {

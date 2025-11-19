@@ -29,7 +29,7 @@
     }
 
     &_header-text::after {
-      right: 956px;
+      right: 963px;
     }
 
     &_form {
@@ -108,16 +108,22 @@
       padding: 15px; // smaller padding for mobile
 
       &_header-text {
-        font-size: 18px; // reduce font size a bit
+        font-size: 15px; // reduce font size a bit
         text-align: center; // center text on small screens
+        
+        
       }
+
+      
 
       &_header-text::before {
         right: 0;
+        height: 3px;
       }
 
       &_header-text::after {
-        left: 122px;
+        left: 106px;
+        height: 3px;
       }
 
       &_form {
